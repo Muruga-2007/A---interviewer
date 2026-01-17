@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Generated reports
+reports/
+
+# Temporary audio files
+*.wav
+
+# IDE settings
+.vscode/
+.idea/
+
+# Virtual Environments
+env/
+venv/
+.venv/
